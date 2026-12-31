@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>For Pruthvi 🤍</title>
+<meta property="og:title" content="For Pruthvi 🤍">
+<meta property="og:description" content="I wrote something for you">
+<meta name="claude:search" content="A handwritten-style verse about friendship and an apology, opened with a button and read by scrolling. Soft sunset colors.">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Patrick+Hand&display=swap" rel="stylesheet">
+<style>
+:root{--top:#ffe3d8;--bot:#e6dcf5;--ink:#3d2f55;--soft:#a2476b;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--top:#2b2145;--bot:#171a30;--ink:#f3e9f4;--soft:#ffadc4}}
+:root[data-theme="dark"]{color-scheme:dark;--top:#2b2145;--bot:#171a30;--ink:#f3e9f4;--soft:#ffadc4}
+body{margin:0;min-height:100%;background:linear-gradient(var(--top),var(--bot));color:var(--ink);font:1.3rem/1.6 'Patrick Hand',cursive;text-align:center}
+main{max-width:30rem;margin:auto;padding:0 1.25rem}
+h1{font:600 3rem/1.15 Caveat,cursive;color:var(--soft);margin:0 0 1.5rem}
+#cover{padding:30vh 0}
+button{font:inherit;background:var(--soft);color:var(--top);border:0;border-radius:2rem;padding:.6rem 2rem;cursor:pointer}
+#verse{padding:4rem 0}
+#verse p{white-space:pre-line;margin:0 0 1.6rem}
+#verse p.big{font:600 2rem/1.4 Caveat,cursive;color:var(--soft);margin:3rem 0}
+</style></head><body><main>
+<div id="cover"><h1>I wrote something<br>for you 🤍</h1><button id="open">Open it</button></div>
+<div id="verse" hidden></div>
+</main>
+<script type="text/plain" id="t">Hey Pruthvi,
+before this year ends,
+there are a few things
+I want you to know.
+
+You with your camera, your quiet way,
+catching the little things day by day.
+You keep to yourself, but those who get near
+know small little gestures are what you hold dear.
+
+It all began in our very first year,
+adjacent USNs sat us near.
+Side by side in the labs we'd be,
+that's where you first started talking with me.
+Playful and joyful, in a bubble your own,
+I didn't know then how close we'd have grown.
+
+Then came cultural events and college day,
+the dances, the noise, the fun on the way.
+Then came Mysore, and slowly but sure,
+our friendship grew stronger, honest and pure.
+
+Then came my breakup 😂, remember that class?
+The training day when it all spilled at last.
+I don't know why, but right there I felt safe,
+I'd carried it alone, and you gave it a place.
+You offered to listen to all I'd been through,
+I'll never forget that. I never will do.
+
+Then home didn't feel like home anymore,
+but you gave me hope when my heart was sore.
+To be honest, the only girl I've cried before
+is you, through a voice note, and nobody more.
+
+Then came Goa, and you were there too,
+the other ones felt a bit empty without you.
+
+Then came our group, our "povof8",
+and Anna's story, by Pilikula lake.
+Right in the middle you opened your heart,
+I was star struck, right from the start.
+You two deserve the world, it's true,
+nothing less than that for him and you.
+
+Then came the trouble my ex and her boyfriend made,
+you saw things and photos that left me afraid.
+I didn't know what to do at that time,
+I'm still ashamed, the burden was mine.
+I could have dealt with it all on my own,
+I'm really sorry, you should've been left alone.
+
+Then came your family, so loving and kind,
+Anu akka and Thanu, the sweetest you'd find.
+Your mother, your grandmother, everyone there,
+invited me in with such warmth and care.
+
+And how to forget our project trio,
+me, you and Shetty 😂🤣, the heroes, you know.
+Preparing our slides on the very same day,
+while Venky bro, our guide, had no clue anyway.
+He knew nothing of us or the work we had planned,
+yet somehow we managed, it all went as planned.
+
+You're grumpy at times, koopa muugina tudi alli yaavathuu 😂,
+yet your presence is warm, and it's soothing too.
+You see beyond the mask that I wear,
+when everything's breaking, you notice, you care.
+
+See, Pruthvi, I don't want to lose this bond,
+I'll cherish it forever, through college and beyond.
+Somehow, somewhere, you helped me find me,
+your words will stay till the last day I see.
+
+Now I won't be there with "eno heikittu",
+"bro" and "free iddiya?" to irritate you,
+then "enilla, mathe heltene" 😂,
+who'll drive you as mad as you got from me?
+
+So please don't forget me, bro, okay?
+I'll drop you a message every now and then on the way.
+Please do reply, I'm asking you,
+and reply to those reels I send you too 😂.
+
+Lots of love, may you get the best life can do,
+I'll be among those clapping loudest for you.
+
+Love you brooooo 💓</script>
+<script>
+const v=document.getElementById('verse');
+for(const s of document.getElementById('t').textContent.split('\n\n')){const p=document.createElement('p');p.textContent=s;if(s.startsWith('Love you'))p.className='big';v.append(p)}
+document.getElementById('open').onclick=()=>{document.getElementById('cover').hidden=true;v.hidden=false;scrollTo(0,0)};
+</script></body></html>
